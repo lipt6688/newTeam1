@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29261ecec0bd60d44b37d30c775fd438, type: 3}
+  m_Name: WorldMap
+  m_EditorClassIdentifier: 
+  worldSeed: 424242
+  fireIslandCenter: {x: 0, y: 0}
+  grassIslandCenter: {x: 200, y: 0}
+  iceIslandCenter: {x: 100, y: 173}
+  islandInfluenceScale: 140
+  islandEdgeNoise: 14
+  mazeWidthCells: 31
+  mazeHeightCells: 31
+  kingCityOffsetFromIsland: 18
+  spawnRingInnerCellOffset: 3
+  spawnRingThicknessCells: 12
+  wallDisplayHp: 999999
+  wildRiverBandCount: 14
+  wildRiverMinRunCells: 110
+  wildRiverMaxRunCells: 260
+  wildRiverHalfWidthCells: 1
+  wildRiverBridgeSpacingCells: 32
+  wildFeatureExtentFromIslands: 320
+  wildWallSegmentCount: 140
+  wildWallMinLenCells: 22
+  wildWallMaxLenCells: 72
+  wildMonsterSpawnerCount: 36
+  wildSpawnerHp: 240
+  wildSpawnerSpawnInterval: 3.25
+  wildSpawnerSpawnInnerRadius: 1.05
+  wildSpawnerSpawnOuterRadius: 3.4

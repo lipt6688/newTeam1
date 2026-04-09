@@ -1,0 +1,11 @@
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="Vampire.IceGroundWarningBossAbility" preserve="all" />
+    <type fullname="Vampire.WalkBossAbility" preserve="all" />
+    <type fullname="Vampire.ChargeBossAbility" preserve="all" />
+    <type fullname="Vampire.ShotgunBossAbility" preserve="all" />
+    <type fullname="Vampire.BulletHellBossAbility" preserve="all" />
+    <type fullname="Vampire.GrenadeBossAbility" preserve="all" />
+    <type fullname="Vampire.Projectile" preserve="all" />
+  </assembly>
+</linker>
